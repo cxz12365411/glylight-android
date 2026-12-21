@@ -1,0 +1,17 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.any" android:required="false"/>
+    <application android:label="荧标" android:theme="@style/AppTheme" android:icon="@mipmap/ic_launcher" android:allowBackup="false" android:usesCleartextTraffic="false" android:enableOnBackInvokedCallback="false">
+        <provider android:name=".PhotoProvider" android:authorities="cn.glylight.lab.photo" android:exported="false" android:grantUriPermissions="true"/>
+        <activity android:name=".LabCamera" android:exported="false" android:screenOrientation="portrait" android:configChanges="keyboardHidden|keyboard|orientation|screenSize|smallestScreenSize|uiMode" />
+        <activity android:name=".MainActivity" android:exported="true" android:configChanges="keyboardHidden|keyboard|orientation|screenSize|smallestScreenSize|uiMode" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

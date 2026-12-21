@@ -1,0 +1,401 @@
+/* Image colour workbench */
+.ct-inspect,
+.ct-note {
+  display: grid;
+  gap: 9px;
+  min-width: 0;
+}
+.ct-inspect {
+  padding-block: 5px;
+}
+.ct-inspect small,
+.ct-note small,
+.ct-patch small,
+.ct-spot small,
+.ct-codes small,
+.ct-method {
+  color: #527274;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.ct-swatch {
+  display: inline-block;
+  flex: none;
+  width: 25px;
+  height: 25px;
+  border: 1px solid #002f3526;
+  border-radius: 9px;
+  vertical-align: middle;
+}
+.ct-paint,
+.ct-recipe,
+.ct-duo span,
+.ct-patch,
+.ct-spot,
+.ct-compare {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  font-variant-numeric: tabular-nums;
+}
+.ct-recipe {
+  color: #205456;
+  font-size: 13px;
+  line-height: 1.45;
+  font-weight: 600;
+}
+.ct-recipe i,
+.ct-duo i {
+  width: 15px;
+  height: 15px;
+  border-radius: 5px;
+}
+.ct-paint b,
+.ct-spot b {
+  font-size: 14px;
+  letter-spacing: 0.1px;
+}
+.ct-duo {
+  display: grid;
+  gap: 6px;
+  font-size: 12px;
+}
+.ct-duo span {
+  font-size: 12px;
+}
+.ct-codes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  background: #e1ebea;
+  border: 1px solid #e1ebea;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.ct-codes span {
+  padding: 10px 5px 9px 11px;
+  background: #f8fbfa;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.ct-codes b {
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+.ct-compare {
+  background: #ebf7f4;
+  border-radius: 12px;
+  padding: 11px;
+  line-height: 1.4;
+  color: #0b524e;
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+.ct-compare strong {
+  margin-left: auto;
+  font-size: 15px;
+}
+.ct-note p,
+.ct-capture {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #355d61;
+}
+.ct-matrix {
+  font-family: monospace;
+  white-space: nowrap;
+  overflow: auto;
+  font-size: 11px !important;
+}
+.ct-spot {
+  padding: 8px;
+  background: #f1f6f6;
+  border-radius: 12px;
+}
+.ct-spot .ct-swatch {
+  width: 38px;
+  height: 38px;
+}
+.ct-spot div,
+.ct-patch span {
+  display: grid;
+  gap: 2px;
+}
+.ct-spot div:last-child {
+  margin-left: auto;
+  text-align: right;
+}
+.ct-spot b {
+  font-size: 13px;
+}
+.ct-patch {
+  padding-block: 4px;
+  border-block-end: 1px solid #e1ebea;
+  font-size: 13px;
+}
+.ct-target,
+.ct-bottom {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: 6px;
+}
+.ct-bottom {
+  grid-template-columns: 1fr 1.65fr;
+  position: sticky;
+  bottom: -1px;
+  background: #fff;
+  padding-block: 5px;
+}
+.ct-target input {
+  font-size: 14px;
+  min-width: 0;
+  padding-inline: 8px;
+}
+.ct-target .btn,
+.ct-patch .btn {
+  padding: 0 10px;
+  width: auto;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.ct-patch button {
+  margin-inline-start: auto;
+}
+.ct-tabs {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  gap: 4px;
+  border-radius: 13px;
+  background: #eff5f4;
+  padding: 4px;
+}
+.ct-tabs button {
+  min-height: 37px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #3c6665;
+}
+.ct-tabs .on {
+  background: #0c4b4e;
+  color: white;
+  box-shadow: 0 2px 3px #00343826;
+}
+#ct-sheet {
+  min-width: 0;
+}
+#ct-sheet .ct-lens {
+  height: clamp(194px, 28vh, 320px);
+  border-radius: 13px;
+}
+#ct-xy {
+  color: #e9f8f6;
+  font-size: 12px;
+}
+#ct-sheet .ct-size {
+  width: auto;
+  min-width: 0;
+  font-size: 14px;
+  padding-inline: 9px;
+}
+#ct-sheet .u-zoom button {
+  font-size: 13px;
+  font-weight: 600;
+  width: 45px;
+}
+#ct-sheet .ct-bottom button {
+  min-height: 44px;
+}
+.ct-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: space-between;
+}
+.ct-toolbar .btn {
+  width: auto;
+  flex: none;
+  min-height: 41px;
+  padding-inline: 12px;
+}
+.ct-capture {
+  padding: 11px;
+  border-radius: 12px;
+  background: #eef6f5;
+  overflow-wrap: anywhere;
+}
+.ct-ranked {
+  display: grid;
+  gap: 6px;
+  padding: 12px;
+  background: #ebf7f4;
+  border-radius: 14px;
+  color: #164f50;
+}
+.ct-ranked strong {
+  font-size: 15px;
+}
+.ct-ranked small {
+  color: #416864;
+  line-height: 1.45;
+}
+.ct-options {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.ct-options button {
+  background: #f0f6f4;
+  color: #315b59;
+  border: 1px solid #dbe9e6;
+  border-radius: 10px;
+  padding: 9px;
+  font-size: 13px;
+}
+.ct-options button.on {
+  background: #125354;
+  color: #fff;
+}
+.studio .u-choice {
+  grid-template-columns: 1.32fr 0.95fr 1fr 1.12fr;
+}
+.ct-fold {
+  color: #365e61;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.ct-note details {
+  min-width: 0;
+}
+@media (max-width: 365px) {
+  .ct-target .btn,
+  .ct-patch .btn,
+  #ct-sheet .u-arrows button {
+    font-size: 12px;
+    padding-inline: 6px;
+  }
+  .ct-target input {
+    padding-inline: 4px;
+    font-size: 12px;
+  }
+  .ct-spot {
+    gap: 5px;
+  }
+  .ct-spot b {
+    font-size: 11px;
+  }
+  .ct-spot .ct-swatch {
+    width: 29px;
+    height: 29px;
+  }
+  #ct-xy {
+    font-size: 10px;
+  }
+  .ct-toolbar .btn {
+    font-size: 12px;
+  }
+  .ct-codes span {
+    padding-left: 6px;
+  }
+}
+
+.sheet.ct-dialog {
+  max-height: 95vh;
+  overflow: hidden;
+  gap: 9px;
+  padding: 12px 14px max(10px, env(safe-area-inset-bottom));
+}
+.ct-dialog #ct-sheet {
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  flex: 1 1 auto;
+  padding-inline: 2px;
+  min-height: 0;
+}
+.ct-dialog .ct-bottom {
+  position: static;
+  flex-shrink: 0;
+}
+.ct-dialog .ct-bottom button {
+  min-height: 42px;
+}
+.ct-dialog > .between {
+  flex-shrink: 0;
+}
+.ct-dialog .ct-lens {
+  flex-shrink: 0;
+}
+.sheet.ct-dialog {
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  height: 95vh;
+  height: 95dvh;
+}
+.ct-strip {
+  margin-top: 9px;
+  display: grid;
+  gap: 6px;
+}
+.ct-strip small {
+  font-size: 12px;
+  color: #426766;
+}
+.ct-strip-grid {
+  display: grid;
+  gap: 4px;
+  grid-template-columns: repeat(var(--ct-count), minmax(0, 1fr));
+}
+.ct-strip-grid button {
+  border-radius: 9px;
+  border: 1px solid #dce8e4;
+  overflow: hidden;
+  background: #fff;
+  min-height: 66px;
+  display: grid;
+  gap: 2px;
+  padding: 0 0 6px;
+  font-variant-numeric: tabular-nums;
+}
+.ct-strip-grid button[aria-pressed='true'] {
+  border-color: #006f64;
+  background: #e2f6f1;
+  color: #005a51;
+  box-shadow: inset 0 0 0 1px #006f64;
+}
+.ct-strip-grid i {
+  display: block;
+  height: 23px;
+}
+.ct-strip-grid span,
+.ct-strip-grid b {
+  font-size: 12px;
+  color: #1d4849;
+  line-height: 1.3;
+}
+.ct-strip-grid span {
+  font-size: 11px;
+  padding-top: 3px;
+}
+.ct-copy {
+  padding: 3px 4px;
+  user-select: text;
+  color: #005f57;
+  text-align: left;
+}
+.ct-copy b,
+.ct-copy small {
+  display: block;
+}
+.ct-copy small {
+  color: #00756c;
+}
+@media (max-width: 350px) {
+  .ct-strip-grid {
+    gap: 3px;
+  }
+  .ct-strip-grid b {
+    font-size: 10px;
+  }
+}

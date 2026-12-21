@@ -1,0 +1,16 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'cn.glylight.lab'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'cn.glylight.lab'
+        minSdk 26
+        targetSdk 35
+        versionCode 3
+        versionName '3.0.0'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
